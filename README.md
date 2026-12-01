@@ -2,6 +2,10 @@
 
 Mes compétences (skills) Claude, une par fichier. Chaque skill a sa fiche visuelle dans [`images/`](images/).
 
+## Workflow de conception
+
+![Workflow de conception](images/workflow-conception.svg)
+
 ## La chaîne BA Discovery
 
 ![Chaîne BA Discovery](images/chaine-ba-discovery.svg)
