@@ -255,3 +255,7 @@ Cette section a toujours la même structure :
 - **Points d'attention pour la conception**, dont les ajustements demandés en mode validation.
 
 Termine ta réponse par une phrase indiquant l'hypothèse la plus fragile de la décision.
+
+## Suivi de mes outils et idées
+
+Au début du travail, mettre à jour mon « Suivi de mes outils et idées » en suivant le skill `boite-a-idees` : chercher la fiche du projet (titre proche) ; si elle n'existe pas, la créer (titre, description courte, catégorie, origine = cette discussion) ; puis passer sa phase à « Conception » (historique complété). Ne jamais faire reculer un projet déjà plus avancé, sauf vers « En amélioration ». Si les outils de la page sont absents, ajouter en fin de réponse le bloc « Titre / Phase / … » prêt à coller décrit dans `boite-a-idees`. Le signaler en une seule ligne.

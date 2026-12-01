@@ -172,3 +172,7 @@ Un seul document (type de document dédié si la session en propose un, sinon ma
 19. **Sources** (avec dates), s'il y en a
 
 Termine ta réponse par une phrase indiquant ce qui reste le plus fragile dans la refonte.
+
+## Suivi de mes outils et idées
+
+Au début de la refonte, mettre à jour mon « Suivi de mes outils et idées » en suivant le skill `boite-a-idees` : chercher la fiche de l'outil (titre proche) ; si elle n'existe pas, la créer (titre, description tirée du brief reconstitué, catégorie, origine = cette discussion, lien de l'outil s'il en a un) ; puis passer sa phase à « En amélioration » (historique complété). Si les outils de la page sont absents, ajouter en fin de réponse le bloc « Titre / Phase / … » prêt à coller décrit dans `boite-a-idees`. Le signaler en une seule ligne.

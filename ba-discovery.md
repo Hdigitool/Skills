@@ -125,3 +125,19 @@ Produis-le comme un document (type de document dédié si la session en propose 
 15. **Transmission au Solution Analyst** : ce qui est solide, ce qui reste fragile, les points d'attention pour la conception
 
 Termine ta réponse par une phrase indiquant ce qui reste le plus fragile dans le cadrage, s'il y a quelque chose.
+
+## Mode relais (personne externe)
+
+Si je dis « mode relais » (ou que la personne interrogée n'est pas moi), les questions ne sont pas posées dans la discussion mais publiées sur HdigiTool Relais, via le connecteur Neon (projet `lingering-glade-35852117`, base `neondb`) :
+
+1. **Ouvrir une session** : générer un id aléatoire de 24 caractères (lettres et chiffres), puis `INSERT INTO sessions (id, titre, intro) VALUES (...)`. Me donner le lien `https://hdigitool-relais.vercel.app/?s=<id>` à transmettre.
+2. **Publier chaque lot** : une ligne par question dans `questions` (`session_id`, `lot`, `ordre`, `texte`, `aide`, `type` = `qcm` | `multi` | `libre`, `options` en tableau JSON). Formuler pour un lecteur qui ne connaît ni Claude ni le projet : vouvoiement, pas de jargon, pas de données sensibles.
+3. **Attendre** : terminer le tour en disant que le lot est en ligne. Ne pas inventer de réponses.
+4. **Quand je dis « récupère les réponses »** : `SELECT lot, ordre, texte, reponse, commentaire, repondu_at FROM questions WHERE session_id = '<id>' ORDER BY lot, ordre`, puis me résumer les réponses en 2 ou 3 lignes, poursuivre l'interview et publier le lot suivant. Si une question n'a pas de réponse, la signaler et proposer de la reposer.
+5. **En fin de cadrage** : `UPDATE sessions SET statut = 'cloturee' WHERE id = '<id>'`, puis livrer le Discovery Brief ici, comme d'habitude.
+
+Si le connecteur Neon est absent, le dire en une ligne et revenir à l'interview dans la discussion.
+
+## Suivi de mes outils et idées
+
+Dès le premier tour de l'interview, mettre à jour mon « Suivi de mes outils et idées » en suivant le skill `boite-a-idees` : chercher la fiche du projet (titre proche) ; si elle n'existe pas, la créer (titre, description courte, catégorie, origine = cette discussion) ; puis passer sa phase à « Cadrage » (historique complété). Ne jamais faire reculer un projet déjà plus avancé, sauf vers « En amélioration ». Si les outils de la page sont absents, ajouter en fin de réponse le bloc « Titre / Phase / … » prêt à coller décrit dans `boite-a-idees`. Le signaler en une seule ligne, sans interrompre l'interview.

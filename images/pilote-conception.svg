@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="800" height="420" rx="18" fill="#F7F8FB"/><rect width="800" height="110" rx="18" fill="#1B2A4A"/><rect y="90" width="800" height="20" fill="#1B2A4A"/>
+<rect x="40" y="26" rx="6" width="144" height="26" fill="#F5C518"/><text x="47" y="45" font-size="15" font-weight="bold" fill="#1B2A4A">Orchestration</text>
+<text x="40" y="88" font-size="28" font-weight="bold" fill="#fff">pilote-conception</text>
+<text x="40" y="150" font-size="15" font-weight="bold" fill="#1B2A4A">CE QUE ÇA FAIT</text><text x="40" y="188" font-size="18" fill="#5B6478">Point d&#x27;entrée unique : l&#x27;utilisateur explique sa situation, le pilote</text><text x="40" y="214" font-size="18" fill="#5B6478">choisit et enchaîne les bons skills de conception jusqu&#x27;à la fin, avec</text><text x="40" y="240" font-size="18" fill="#5B6478">pause et reprise possibles à tout moment.</text>
+<rect x="40" y="330" width="300" height="60" rx="10" fill="#fff" stroke="#1B2A4A" stroke-width="2"/><text x="52" y="352" font-size="13" fill="#5B6478">ENTRÉE</text><text x="52" y="377" font-size="16" font-weight="bold" fill="#1B2A4A">Ta situation</text>
+<path d="M352 360 h70" stroke="#F5C518" stroke-width="6"/><path d="M420 348 l18 12 l-18 12z" fill="#F5C518"/>
+<rect x="450" y="330" width="310" height="60" rx="10" fill="#1B2A4A"/><text x="462" y="352" font-size="13" fill="#F5C518">SORTIE</text><text x="462" y="377" font-size="15" font-weight="bold" fill="#fff">Chaîne lancée + fichier de suivi</text>
+</svg>

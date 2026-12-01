@@ -151,3 +151,7 @@ La construction est terminée quand tous les incréments sont validés par l'uti
 7. **L'entrée de la check-list sécurité**.
 
 Remets les fichiers à l'utilisateur (ou indique où ils se trouvent s'ils sont déjà chez lui) et termine ta réponse par une phrase indiquant la partie de la solution la plus fragile à surveiller pendant la recette.
+
+## Suivi de mes outils et idées
+
+Au début de la construction, mettre à jour mon « Suivi de mes outils et idées » en suivant le skill `boite-a-idees` : chercher la fiche du projet (titre proche) ; si elle n'existe pas, la créer (titre, description courte, catégorie, origine = cette discussion) ; puis passer sa phase à « Développement » (historique complété) et renseigner le lien de l'outil quand il existe. Ne jamais faire reculer un projet déjà plus avancé, sauf vers « En amélioration ». À la remise, demander en une question si l'outil a été présenté ou mis en production, et mettre la phase à jour selon la réponse. Si les outils de la page sont absents, ajouter en fin de réponse le bloc « Titre / Phase / … » prêt à coller décrit dans `boite-a-idees`. Le signaler en une seule ligne.

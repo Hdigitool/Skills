@@ -135,3 +135,11 @@ Quand le dernier skill du parcours est terminé :
 1. Passe le statut à « terminé » et complète l'historique.
 2. Donne en 5 lignes au maximum : ce qui a été produit (avec les livrables), les questions encore ouvertes et qui peut y répondre, la prochaine action concrète (par exemple le test d'usabilité ou la recette).
 3. Propose une courte rétro en un tour de QCM : quelle étape a coincé, laquelle était de trop, quelle règle ajouter à quel skill. Note les réponses dans le fichier de suivi ; ne modifie aucun skill sans que l'utilisateur le demande.
+
+## Suivi de mes outils et idées
+
+En plus du fichier de suivi du pilote, tenir à jour mon « Suivi de mes outils et idées » en suivant le skill `boite-a-idees` :
+- au démarrage (ou à la reprise), chercher la fiche du projet (titre proche) et la créer si elle n'existe pas (titre, description courte, catégorie, origine = cette discussion) ;
+- à chaque passage d'un skill à l'autre, mettre la phase qui correspond au skill lancé (correspondance dans `boite-a-idees`), historique complété ; ne jamais faire reculer un projet déjà plus avancé, sauf vers « En amélioration » ;
+- à la clôture, demander en une question si l'outil est « Présenté » ou « En production » et mettre la phase à jour.
+Si les outils de la page sont absents, ajouter en fin de réponse le bloc « Titre / Phase / … » prêt à coller décrit dans `boite-a-idees`. Le signaler en une seule ligne.
